@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.coverage
+instance/
+uploads/
+*.py[cod]
+*.db
+node_modules/
+dist/

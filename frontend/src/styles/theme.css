@@ -1,0 +1,513 @@
+.theme-toggle {
+  width: 35px;
+  height: 35px;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  color: #777b86;
+  background: #fff;
+  border: 1px solid #eceef1;
+  border-radius: 9px;
+  transition: color .2s, background .2s, border-color .2s;
+}
+
+.theme-toggle:hover {
+  color: var(--red);
+  border-color: #efb6b5;
+}
+
+.dashboard-alert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 15px;
+}
+
+.alert-row {
+  display: grid;
+  gap: 4px;
+  padding: 11px 0;
+  border-top: 1px solid #edeef1;
+  font-size: 10px;
+}
+
+.alert-row span {
+  color: #838792;
+}
+
+.report-filters {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.report-filters label {
+  display: grid;
+  gap: 6px;
+  color: #626775;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.report-filters input {
+  height: 38px;
+  padding: 0 9px;
+  border: 1px solid #e4e6ea;
+  border-radius: 7px;
+  color: #454957;
+  background: #fff;
+  font: inherit;
+}
+
+.report-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.report-summary article {
+  display: grid;
+  gap: 7px;
+  padding: 15px;
+  border: 1px solid #edeef1;
+  border-radius: 9px;
+}
+
+.report-summary span {
+  color: #838792;
+  font-size: 10px;
+}
+
+.report-summary strong {
+  font: 800 24px Manrope, sans-serif;
+}
+
+.report-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.notification-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 14px 0;
+  border-top: 1px solid #edeef1;
+}
+
+.notification-mark {
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  flex: none;
+  border-radius: 8px;
+  color: #d62828;
+  background: #fff0ef;
+}
+
+.notification-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.notification-copy b {
+  font-size: 11px;
+}
+
+.notification-copy p {
+  margin: 5px 0;
+  color: #777b86;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.notification-copy small {
+  color: #9a9da7;
+  font-size: 9px;
+}
+
+.notification-row.is-read .notification-mark {
+  color: #818692;
+  background: #f0f1f3;
+}
+
+.notification-action {
+  border: 0;
+  color: #c52a30;
+  background: transparent;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.notification-empty {
+  display: grid;
+  justify-items: center;
+  gap: 9px;
+  padding: 30px 12px;
+  color: #898d97;
+  text-align: center;
+  font-size: 11px;
+}
+
+.notification-empty p {
+  margin: 0;
+}
+
+.request-review-row {
+  flex-wrap: wrap;
+}
+
+.request-review-actions {
+  display: flex;
+  gap: 6px;
+  margin-left: auto;
+}
+
+.profile-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.profile-fields label {
+  display: grid;
+  gap: 7px;
+  color: #363a47;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.profile-fields input {
+  height: 42px;
+  padding: 0 11px;
+  border: 1px solid #e4e6ea;
+  border-radius: 8px;
+  color: #454957;
+  background: #fff;
+  font: inherit;
+}
+
+.profile-fields input:disabled {
+  background: #f5f6f7;
+  color: #858a96;
+}
+
+.inventory-receive-form {
+  margin: 18px 0;
+  padding: 16px;
+  border: 1px solid #edeef1;
+  border-radius: 10px;
+  background: #fafbfc;
+}
+
+.inventory-receive-form h4 {
+  margin: 0 0 12px;
+  font: 700 13px Manrope, sans-serif;
+}
+
+.inventory-receive-form .clinical-note {
+  margin: 12px 0;
+}
+
+.admin-management .table-scroll {
+  width: 100%;
+}
+
+.admin-management table small {
+  display: block;
+  margin-top: 3px;
+  color: #858a96;
+}
+
+.admin-management td .button + .button {
+  margin-left: 5px;
+}
+
+.donation-approval {
+  display: grid;
+  gap: 7px;
+  min-width: 150px;
+}
+
+.donation-approval label {
+  display: grid;
+  gap: 4px;
+  color: #767b87;
+  font-size: 9px;
+}
+
+.donation-approval input {
+  height: 32px;
+  border: 1px solid #e4e6ea;
+  border-radius: 6px;
+  padding: 0 7px;
+  font: inherit;
+}
+
+.profile-fields button,
+.profile-fields p {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 760px) {
+  .dashboard-alert-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .report-filters {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .report-filters input {
+    width: 100%;
+  }
+
+  .request-review-actions {
+    width: 100%;
+    margin-left: 40px;
+  }
+
+  .profile-fields {
+    grid-template-columns: 1fr;
+  }
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  background: #11141d;
+  color: #edf0f7;
+  --line: #303543;
+  --muted: #a4a9b5;
+}
+
+html[data-theme="dark"] body,
+html[data-theme="dark"] .dashboard-shell,
+html[data-theme="dark"] .auth-page {
+  color: #edf0f7;
+  background: #11141d;
+}
+
+html[data-theme="dark"] .site-header,
+html[data-theme="dark"] .dashboard-sidebar,
+html[data-theme="dark"] .dashboard-topbar,
+html[data-theme="dark"] .availability-search,
+html[data-theme="dark"] .blood-card,
+html[data-theme="dark"] .step-card,
+html[data-theme="dark"] .donor-cta,
+html[data-theme="dark"] .info-panel,
+html[data-theme="dark"] .availability-page-form,
+html[data-theme="dark"] .metric-card,
+html[data-theme="dark"] .chart-card,
+html[data-theme="dark"] .blood-stock-card,
+html[data-theme="dark"] .table-card,
+html[data-theme="dark"] .appointments-card,
+html[data-theme="dark"] .request-form,
+html[data-theme="dark"] .donor-journey-card,
+html[data-theme="dark"] .eligibility-card,
+html[data-theme="dark"] .request-empty-card,
+html[data-theme="dark"] .dashboard-placeholder,
+html[data-theme="dark"] .report-summary article,
+html[data-theme="dark"] .icon-button,
+html[data-theme="dark"] .theme-toggle,
+html[data-theme="dark"] .sidebar-logout {
+  color: #edf0f7;
+  background-color: #1b202c;
+  border-color: #303543;
+}
+
+html[data-theme="dark"] .hero:before {
+  background: radial-gradient(ellipse at 75% 48%, #30212a 0, #211d27 35%, #11141d 72%);
+}
+
+html[data-theme="dark"] .hero h1,
+html[data-theme="dark"] .section-intro h2,
+html[data-theme="dark"] .section-heading-row h2,
+html[data-theme="dark"] .step-card h3,
+html[data-theme="dark"] .simple-hero h1,
+html[data-theme="dark"] .info-panel h2,
+html[data-theme="dark"] .auth-form-wrap h1,
+html[data-theme="dark"] .dashboard-welcome h1,
+html[data-theme="dark"] .metric-card strong,
+html[data-theme="dark"] .section-card-heading h3,
+html[data-theme="dark"] .blood-group {
+  color: #f1f2f7;
+}
+
+html[data-theme="dark"] .hero-copy,
+html[data-theme="dark"] .section-intro > p,
+html[data-theme="dark"] .step-card p,
+html[data-theme="dark"] .simple-hero > p,
+html[data-theme="dark"] .info-panel p,
+html[data-theme="dark"] .auth-form-wrap > p,
+html[data-theme="dark"] .dashboard-welcome p,
+html[data-theme="dark"] .section-card-heading p,
+html[data-theme="dark"] .metric-card p,
+html[data-theme="dark"] .blood-units,
+html[data-theme="dark"] .sidebar-nav a,
+html[data-theme="dark"] .dashboard-breadcrumb {
+  color: #a4a9b5;
+}
+
+html[data-theme="dark"] .nav-wrap,
+html[data-theme="dark"] .availability-page-form select,
+html[data-theme="dark"] .request-fields input,
+html[data-theme="dark"] .request-fields select,
+html[data-theme="dark"] .auth-form input,
+html[data-theme="dark"] .auth-form select {
+  color: #edf0f7;
+  background-color: #1b202c;
+  border-color: #3a4050;
+}
+
+html[data-theme="dark"] .main-nav > a:not(.button),
+html[data-theme="dark"] .brand {
+  color: #edf0f7;
+}
+
+html[data-theme="dark"] .button-outline {
+  color: #edf0f7;
+  background: #252a37;
+  border-color: #404656;
+}
+
+html[data-theme="dark"] .user-chip b,
+html[data-theme="dark"] .dashboard-breadcrumb b,
+html[data-theme="dark"] .sidebar-label,
+html[data-theme="dark"] .auth-form label {
+  color: #edf0f7;
+}
+
+html[data-theme="dark"] .user-chip small {
+  color: #a4a9b5;
+}
+
+html[data-theme="dark"] .select-wrap {
+  border-color: #3a4050;
+  background: #1b202c;
+}
+
+html[data-theme="dark"] .select-wrap select {
+  color: #edf0f7;
+}
+
+html[data-theme="dark"] .sidebar-nav a.active {
+  background: #3b242b;
+}
+
+html[data-theme="dark"] .sidebar-help {
+  background: #302127;
+  border-color: #51343a;
+}
+
+html[data-theme="dark"] .metric-card,
+html[data-theme="dark"] .chart-card,
+html[data-theme="dark"] .blood-stock-card,
+html[data-theme="dark"] .table-card,
+html[data-theme="dark"] .appointments-card,
+html[data-theme="dark"] .request-form,
+html[data-theme="dark"] .donor-journey-card,
+html[data-theme="dark"] .eligibility-card,
+html[data-theme="dark"] .request-empty-card,
+html[data-theme="dark"] .dashboard-placeholder,
+html[data-theme="dark"] .site-header {
+  border-color: #303543;
+}
+
+html[data-theme="dark"] .alert-row,
+html[data-theme="dark"] .notification-row,
+html[data-theme="dark"] .dashboard-topbar,
+html[data-theme="dark"] .sidebar-logout {
+  border-color: #303543;
+}
+
+html[data-theme="dark"] table th,
+html[data-theme="dark"] table td {
+  border-color: #303543;
+  color: #d3d7e0;
+}
+
+html[data-theme="dark"] .recharts-cartesian-axis-tick-value,
+html[data-theme="dark"] .recharts-legend-item-text {
+  fill: #b6bbc7;
+  color: #b6bbc7;
+}
+
+html[data-theme="dark"] .auth-side {
+  background: #8f2028;
+}
+
+html[data-theme="dark"] .blood-card:hover {
+  background: #252936;
+}
+
+html[data-theme="dark"] .report-filters label,
+html[data-theme="dark"] .notification-copy p {
+  color: #a4a9b5;
+}
+
+html[data-theme="dark"] .report-filters input {
+  color: #edf0f7;
+  background: #1b202c;
+  border-color: #3a4050;
+}
+
+html[data-theme="dark"] .profile-fields label {
+  color: #edf0f7;
+}
+
+html[data-theme="dark"] .profile-fields input {
+  color: #edf0f7;
+  background: #1b202c;
+  border-color: #3a4050;
+}
+
+html[data-theme="dark"] .profile-fields input:disabled {
+  background: #252a37;
+  color: #a4a9b5;
+}
+
+html[data-theme="dark"] .inventory-receive-form {
+  background: #171b25;
+  border-color: #303543;
+}
+
+html[data-theme="dark"] .donation-approval label {
+  color: #a4a9b5;
+}
+
+html[data-theme="dark"] .donation-approval input {
+  color: #edf0f7;
+  background: #1b202c;
+  border-color: #3a4050;
+}
+
+html[data-theme="dark"] .notification-mark {
+  background: #3b242b;
+}
+
+@media print {
+  .dashboard-sidebar-wrap,
+  .dashboard-topbar,
+  .dashboard-welcome,
+  .report-filters,
+  .report-actions,
+  .dashboard-mobile-menu {
+    display: none !important;
+  }
+
+  .dashboard-main {
+    margin: 0 !important;
+  }
+
+  .dashboard-content {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+}
